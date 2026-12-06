@@ -1,0 +1,21 @@
+# Compiled binaries and object files
+mini-redis
+*.o
+build/
+
+# AOF persistence files
+*.aof
+appendonly.aof
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor / OS files
+.DS_Store
+*.swp
+
+# Local resume / portfolio notes
+RESUME_AND_PORTFOLIO.md
+
